@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Joke Break - API Project</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h2>☻ Joke Break</h2>
+            <span>Public API Project</span>
+        </header>
+
+        <section class="hero">
+            <p class="tag">TASK 02 · API INTEGRATION</p>
+
+            <h1>A little laugh,<br>
+                <span>one API call away.</span>
+            </h1>
+
+            <p>
+                Get a fresh random joke with just one click!
+            </p>
+
+            <button id="fetch-joke" type="button">
+                Get a Random Joke ↗
+            </button>
+        </section>
+
+        <section class="result-card">
+
+            <p class="tag">LIVE API RESPONSE</p>
+
+            <h2>Your Joke of the Moment</h2>
+
+            <div id="joke-area" aria-live="polite">
+                <p>Click the button to discover a joke!</p>
+            </div>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+        <section class="steps">
+
+            <div>
+                <h3>01. Request</h3>
+                <p>Connect to the public API.</p>
+            </div>
+
+            <div>
+                <h3>02. Process</h3>
+                <p>Extract information from JSON.</p>
+            </div>
+
+            <div>
+                <h3>03. Display</h3>
+                <p>Show the joke on the webpage.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
